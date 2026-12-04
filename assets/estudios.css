@@ -371,3 +371,12 @@ p { margin: 0; }
 .tabla { width: 100%; border-collapse: collapse; font-size: .95rem; min-width: 480px; }
 .tabla th, .tabla td { text-align: left; padding: 12px 14px 12px 0; border-bottom: 1px solid var(--linea); vertical-align: top; }
 .tabla th { color: var(--tinta); font-weight: 600; }
+
+/* Aviso de cookies (discreto) */
+.aviso-cookies { position: fixed; left: 16px; bottom: 16px; z-index: 60; max-width: 360px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; background: var(--blanco, #fff); color: var(--tinta); border: 1px solid var(--linea); border-radius: 14px; padding: 12px 14px; box-shadow: 0 8px 24px rgb(0 0 0 / .10); font-size: .86rem; line-height: 1.45; }
+.aviso-cookies[hidden] { display: none; }
+.aviso-cookies p { flex: 1 1 180px; margin: 0; color: var(--tinta-2); }
+.aviso-cookies a { color: var(--tinta); }
+.aviso-cookies div { display: flex; gap: 6px; }
+.aviso-cookies .boton { min-height: 34px; padding: 0 14px; font-size: .85rem; }
+@media (max-width: 760px) { .aviso-cookies { left: 10px; right: 10px; max-width: none; bottom: 84px; } }
