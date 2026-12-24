@@ -380,3 +380,22 @@ p { margin: 0; }
 .aviso-cookies div { display: flex; gap: 6px; }
 .aviso-cookies .boton { min-height: 34px; padding: 0 14px; font-size: .85rem; }
 @media (max-width: 760px) { .aviso-cookies { left: 10px; right: 10px; max-width: none; bottom: 84px; } }
+.pie li.redes { display: flex; gap: 14px; padding-top: 10px; }
+.pie li.redes a { display: inline-flex; color: var(--tinta-3); }
+.pie li.redes a:hover { color: var(--tinta); }
+.actualizado { color: var(--tinta-3); font-size: .85rem; margin-top: 8px; }
+.plan li.opcional { color: var(--tinta-3); }
+.plan .regalo { display: flex; align-items: center; gap: 12px; margin: -12px 0 24px; padding: 12px 14px; border-radius: 12px; background: var(--papel); border: 1px solid var(--linea); text-decoration: none; color: var(--tinta); }
+.plan .regalo:hover { border-color: var(--tinta-3); }
+.plan .regalo img { flex: none; border-radius: 8px; }
+.plan .regalo b { display: block; font-size: .92rem; }
+.plan .regalo small { display: block; font-size: .8rem; color: var(--tinta-3); margin-top: 2px; }
+
+/* Reseñas de Google */
+.resenas { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 18px; margin-bottom: 28px; }
+.resena { margin: 0; background: var(--blanco); border: 1px solid var(--linea); border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 12px; }
+.resena blockquote { margin: 0; }
+.resena figcaption { margin-top: auto; color: var(--tinta-2); font-size: .9rem; }
+.estrellas { color: #b45309; letter-spacing: 1px; }
+@media (prefers-color-scheme: dark) { .estrellas { color: #f59e0b; } }
+@media (prefers-color-scheme: dark) { .rp-sello, .selector-pago .ahorro { color: #1a0f07; } }

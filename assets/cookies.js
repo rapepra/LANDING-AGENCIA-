@@ -21,7 +21,7 @@
   aviso.setAttribute("role", "dialog");
   aviso.setAttribute("aria-label", "Cookies");
   aviso.hidden = true;
-  aviso.innerHTML = '<p>Usamos cookies de análisis para mejorar la web. <a href="/cookies/">Más información</a></p>' +
+  aviso.innerHTML = '<p>Usamos cookies de análisis para mejorar la web. <a href="/cookies/">Política de cookies</a></p>' +
     '<div><button type="button" class="boton claro pequeno" data-cookies="no">Rechazar</button>' +
     '<button type="button" class="boton pequeno" data-cookies="si">Aceptar</button></div>';
   document.body.appendChild(aviso);

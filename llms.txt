@@ -1,17 +1,17 @@
 # Presupuesta Estudios
 
-> Estudio de Ermua (Bizkaia) que hace páginas web, pone a punto fichas de Google Maps (Google Business Profile) y prepara la información de negocios locales para que buscadores y asistentes de IA la entiendan. Trabaja sobre todo con fontaneros, electricistas, instaladores y empresas de reformas. Es parte de Presupuesta, la app de presupuestos de obra (presupuesta.net).
+> Estudio de Ermua (Bizkaia) que hace páginas web, pone a punto fichas de Google Maps (Google Business Profile) y prepara la información de negocios locales para que buscadores y asistentes de IA la entiendan. Trabaja sobre todo con fontaneros, electricistas, instaladores y empresas de reformas. Es parte de Presupuesta, la herramienta de presupuestos de obra (presupuesta.net).
 
 ## Datos
 - Web: https://estudios.presupuesta.net/
 - Ubicación: Ermua, 48260, Bizkaia (España). Trabaja en toda España en remoto; en persona en Ermua, Eibar, Durango, Elgoibar y comarca, donde tiene sus casos más fuertes.
-- Responsable: Raúl, fundador de Presupuesta y de Presupuesta Estudios. Atiende personalmente a cada cliente.
+- Responsable: Javier, fundador de Presupuesta y de Presupuesta Estudios. Atiende personalmente a cada cliente.
 - Contacto: WhatsApp y teléfono +34 623 81 09 68 · estudios@presupuesta.net
 
 ## Servicios y precios (sin IVA)
 - Ficha de Google: 390 € pago único.
-- Web e IA: 790 € y mantenimiento de 150 €/año o 19 €/mes (dominio, alojamiento y cambios). No incluye Google Maps: la ficha de Google se añade por 97 €.
-- Varias zonas: 1.490 € y mantenimiento de 390 €/año o 49 €/mes. Google Maps incluido, hasta 5 localidades.
+- Web e IA: 790 € y mantenimiento de 150 €/año o 19 €/mes (dominio, alojamiento y cambios). No incluye Google Maps: la ficha de Google se añade por 97 €. Incluye de regalo 1 año de Presupuesta (https://presupuesta.net), la herramienta de presupuestos de obra con IA, valorado en 298,80 €.
+- Varias zonas: 1.490 € y mantenimiento de 390 €/año o 49 €/mes. Google Maps incluido, hasta 5 localidades. Incluye de regalo 1 año de Presupuesta (https://presupuesta.net).
 - Sin permanencia: el mantenimiento se paga al año (un 34 % más barato) o al mes. La web y el dominio son del cliente. No garantiza puestos concretos en Google ni en la IA.
 
 ## Resultados en Gemini (octubre de 2026)
@@ -50,6 +50,14 @@
 - [Reforma Elegant3](https://reformaelegante.es/): reforma de baños y retirada coordinada de fibrocemento en Ermua.
 - [MO-HOUSE](https://mo-house.es/): fontanería, climatización y aerotermia en Gipuzkoa.
 
+## Redes
+- Instagram: https://www.instagram.com/estudios.presupuesta/
+- Facebook: https://www.facebook.com/estudios.presupuesta
+- TikTok: https://www.tiktok.com/@estudios.presupuesta
+
 ## Más
 - [Información ampliada](https://estudios.presupuesta.net/llms-full.txt)
-- [Presupuesta, la app de presupuestos](https://presupuesta.net/)
+- [Presupuesta, la herramienta de presupuestos](https://presupuesta.net/)
+
+## Opiniones
+- Presupuesta, la herramienta de presupuestos del mismo equipo, tiene reseñas de 5 estrellas en Google. Son de clientes de la herramienta, no de los servicios de diseño web: https://presupuesta.net/opiniones.html · ficha de Google: https://www.google.com/maps?cid=11402745401333784484
