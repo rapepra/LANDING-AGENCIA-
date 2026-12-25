@@ -10,7 +10,7 @@
 
 ## Servicios y precios (sin IVA)
 - Ficha de Google: 390 € pago único.
-- Web e IA: 790 € y mantenimiento de 150 €/año o 19 €/mes (dominio, alojamiento y cambios). No incluye Google Maps: la ficha de Google se añade por 97 €. Incluye de regalo 1 año de Presupuesta (https://presupuesta.net), la herramienta de presupuestos de obra con IA, valorado en 298,80 €.
+- Web e IA: 790 € y mantenimiento de 150 €/año o 19 €/mes (dominio, alojamiento y cambios). No incluye Google Maps: la ficha de Google se añade por 97 €. Incluye de regalo 1 año de Presupuesta (https://presupuesta.net), la herramienta de presupuestos de obra con IA (traduce el presupuesto a 12 idiomas y prepara el borrador de la factura), valorado en 298,80 €.
 - Varias zonas: 1.490 € y mantenimiento de 390 €/año o 49 €/mes. Google Maps incluido, hasta 5 localidades. Incluye de regalo 1 año de Presupuesta (https://presupuesta.net).
 - Sin permanencia: el mantenimiento se paga al año (un 34 % más barato) o al mes. La web y el dominio son del cliente. No garantiza puestos concretos en Google ni en la IA.
 

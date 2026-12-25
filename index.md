@@ -32,7 +32,7 @@ Javier, fundador de Presupuesta (la herramienta de presupuestos) y de Presupuest
 
 ## Precios (sin IVA, 21 %)
 - Ficha de Google: 390 €, pago único. Incluye un informe de cómo aparece el negocio en la IA.
-- Web e IA: 790 € más mantenimiento de 150 €/año o 19 €/mes. El mantenimiento incluye dominio, alojamiento y cambios en la web. No incluye Google Maps: la ficha de Google se añade por 97 €. Incluye de regalo 1 año de Presupuesta (https://presupuesta.net), la herramienta de presupuestos de obra con IA, valorado en 298,80 €.
+- Web e IA: 790 € más mantenimiento de 150 €/año o 19 €/mes. El mantenimiento incluye dominio, alojamiento y cambios en la web. No incluye Google Maps: la ficha de Google se añade por 97 €. Incluye de regalo 1 año de Presupuesta (https://presupuesta.net), la herramienta de presupuestos de obra con IA (traduce el presupuesto a 12 idiomas y prepara el borrador de la factura), valorado en 298,80 €.
 - Varias zonas: 1.490 € más mantenimiento de 390 €/año o 49 €/mes. Google Maps incluido. Páginas para hasta 5 localidades, varias fichas o sedes e informe mensual de llamadas. Incluye de regalo 1 año de Presupuesta (https://presupuesta.net).
 - Sin permanencia: el mantenimiento se paga al año (un 34 % más barato) o al mes, y el mensual se deja cuando se quiera. La web y el dominio son del cliente.
 - Revisión inicial gratuita por WhatsApp.
