@@ -399,3 +399,11 @@ p { margin: 0; }
 .estrellas { color: #b45309; letter-spacing: 1px; }
 @media (prefers-color-scheme: dark) { .estrellas { color: #f59e0b; } }
 @media (prefers-color-scheme: dark) { .rp-sello, .selector-pago .ahorro { color: #1a0f07; } }
+
+/* Precios: propuesta de valor */
+.plan { position: relative; }
+.plan .etiqueta-plan { position: absolute; top: -13px; left: 48px; font: 600 .75rem/1 var(--texto); color: #fff; background: var(--acento); border-radius: 999px; padding: 7px 12px; }
+.plan .mensual b { color: var(--tinta); }
+.plan .valor-plan { margin: -8px 0 24px; padding: 12px 14px; border-radius: 12px; background: var(--papel); border: 1px solid var(--linea); font-size: .92rem; color: var(--tinta); }
+.garantias-precios { list-style: none; margin: 28px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px 22px; color: var(--tinta-2); font-size: .95rem; }
+.garantias-precios li::before { content: "✓"; color: var(--acento); font-weight: 700; margin-right: 8px; }

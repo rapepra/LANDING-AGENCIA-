@@ -32,9 +32,9 @@ Javier, fundador de Presupuesta (la herramienta de presupuestos) y de Presupuest
 
 ## Precios (sin IVA, 21 %)
 - Ficha de Google: 390 €, pago único. Incluye un informe de cómo aparece el negocio en la IA.
-- Web e IA: 790 € más mantenimiento de 150 €/año o 19 €/mes. El mantenimiento incluye dominio, alojamiento y cambios en la web. No incluye Google Maps: la ficha de Google se añade por 97 €. Incluye de regalo 1 año de Presupuesta (https://presupuesta.net), la herramienta de presupuestos de obra con IA (traduce el presupuesto a 12 idiomas y prepara el borrador de la factura), valorado en 298,80 €.
-- Varias zonas: 1.490 € más mantenimiento de 390 €/año o 49 €/mes. Google Maps incluido. Páginas para hasta 5 localidades, varias fichas o sedes e informe mensual de llamadas. Incluye de regalo 1 año de Presupuesta (https://presupuesta.net).
-- Sin permanencia: el mantenimiento se paga al año (un 34 % más barato) o al mes, y el mensual se deja cuando se quiera. La web y el dominio son del cliente.
+- Web e IA: 790 € más mantenimiento de 150 €/año. El mantenimiento incluye dominio, alojamiento y cambios en la web. No incluye Google Maps: la ficha de Google se añade por 97 €.
+- Varias zonas: 1.490 € más mantenimiento de 390 €/año. Google Maps incluido. Páginas para hasta 5 localidades, varias fichas o sedes e informe mensual de llamadas.
+- Sin permanencia: el mantenimiento se paga una vez al año y cada año decides si renuevas. La web y el dominio son del cliente.
 - Revisión inicial gratuita por WhatsApp.
 
 ## Resultados comprobables (Gemini, 28 de octubre de 2026)
@@ -60,7 +60,7 @@ Las respuestas de la IA varían según el usuario, la ubicación y el momento. P
 ## Preguntas frecuentes (actualizado el 10/12/2026)
 
 ### ¿Cuánto cuesta una web para un fontanero, electricista o empresa de reformas?
-790 € + IVA la web, con mantenimiento de 150 €/año o 19 €/mes que incluye dominio, alojamiento y cambios. Si trabajas en varios pueblos, el plan Varias zonas cuesta 1.490 € + IVA, con páginas para hasta 5 localidades y Google Maps incluido. Si solo quieres poner a punto la ficha de Google, son 390 € en un único pago. Con los planes Web e IA y Varias zonas te regalamos además 1 año de Presupuesta, nuestra herramienta para hacer presupuestos de obra con IA desde el móvil (valorada en 298,80 €). Precios cerrados y publicados: sabes lo que pagas antes de empezar.
+790 € + IVA la web, con mantenimiento de 150 €/año que incluye dominio, alojamiento y cambios. Si trabajas en varios pueblos, el plan Varias zonas cuesta 1.490 € + IVA, con páginas para hasta 5 localidades y Google Maps incluido. Si solo quieres poner a punto la ficha de Google, son 390 € en un único pago. Precios cerrados y publicados: sabes lo que pagas antes de empezar.
 
 ### ¿Qué diferencia hay con hacerme la web en Wix o con una plantilla?
 Una plantilla te da una web bonita, pero vacía para Google: no sabe qué haces, en qué pueblos ni para qué urgencias. Nosotros hacemos la web a mano y rápida en el móvil, con una página por servicio y por zona, botones de llamada y WhatsApp, datos estructurados y preguntas frecuentes, para que Google y las IAs como Gemini o ChatGPT te entiendan y te recomienden. Además no pierdes horas peleándote con el editor: lo hacemos nosotros.
@@ -78,7 +78,7 @@ Sí. Nos cuentas por WhatsApp o en una llamada qué haces, cómo trabajas y en q
 Usamos fotos reales de tus trabajos, porque es lo que da confianza al cliente y lo que Google valora, y nada de fotos de banco de imágenes. Te decimos qué fotos sacar con el móvil en tus obras y nosotros las preparamos para que se vean bien y carguen rápido.
 
 ## Contacto
-- WhatsApp y teléfono: +34 623 81 09 68
+- WhatsApp (atención 24 h) y teléfono: +34 623 81 09 68
 - Email: estudios@presupuesta.net
 - Web: https://estudios.presupuesta.net/
 
@@ -91,4 +91,4 @@ Usamos fotos reales de tus trabajos, porque es lo que da confianza al cliente y 
 - Qué tiene que tener la web de un gremio: https://estudios.presupuesta.net/guias/que-tiene-que-tener-la-web-de-un-gremio/
 
 ## Opiniones
-- Presupuesta, la herramienta de presupuestos del mismo equipo, tiene reseñas de 5 estrellas en Google. Son de clientes de la herramienta, no de los servicios de diseño web: https://presupuesta.net/opiniones.html · ficha de Google: https://www.google.com/maps?cid=11402745401333784484
+- Presupuesta y Presupuesta Estudios son el mismo equipo y comparten las reseñas de Google, de 5 estrellas. Las que se citan en la web hablan de la herramienta de presupuestos: https://presupuesta.net/opiniones.html · ficha de Google: https://www.google.com/maps?cid=11402745401333784484
