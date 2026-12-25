@@ -150,7 +150,7 @@
     (function () {
       var c = document.querySelector(".cabecera"), b = document.querySelector(".barra-movil");
       function f() { var y = window.scrollY; c.classList.toggle("con-borde", y > 8); b.classList.toggle("visible", y > 600); }
-      window.addEventListener("scroll", f, { passive: true }); f();
+      window.addEventListener("scroll", f, { passive: true }); requestAnimationFrame(f);
     })();
   </script>
   <script src="/assets/cookies.js?v=20261204" defer></script>
