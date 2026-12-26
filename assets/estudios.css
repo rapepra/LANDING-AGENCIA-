@@ -7,7 +7,7 @@
   --blanco: #ffffff;
   --tinta: #171614;
   --tinta-2: #57534e;
-  --tinta-3: #8a847c;
+  --tinta-3: #6f6961;
   --linea: #e4e0d8;
   --acento: #c2410c;
   --pantalla: #131313;
@@ -407,3 +407,31 @@ p { margin: 0; }
 .plan .valor-plan { margin: -8px 0 24px; padding: 12px 14px; border-radius: 12px; background: var(--papel); border: 1px solid var(--linea); font-size: .92rem; color: var(--tinta); }
 .garantias-precios { list-style: none; margin: 28px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px 22px; color: var(--tinta-2); font-size: .95rem; }
 .garantias-precios li::before { content: "✓"; color: var(--acento); font-weight: 700; margin-right: 8px; }
+
+/* Portada con la prueba al lado: respuesta real de Gemini */
+.portada-prueba .envoltura { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 40px 64px; align-items: center; }
+.portada-prueba h1 { font-size: clamp(2.7rem, 6.4vw, 5rem); }
+.prueba { margin: 0; }
+.prueba-chat { display: flex; flex-direction: column; gap: 20px; padding: 24px; font-size: .98rem; line-height: 1.55; }
+.prueba .rp-ficha { grid-template-columns: 56px minmax(0, 1fr); margin: 0; }
+.prueba .rp-ficha img { width: 56px; height: 56px; }
+.prueba figcaption { margin-top: 14px; font-size: .85rem; color: var(--tinta-2); }
+.prueba figcaption a { text-underline-offset: 3px; }
+@media (max-width: 960px) { .portada-prueba .envoltura { grid-template-columns: minmax(0, 1fr); } .prueba { max-width: 560px; } }
+
+/* Menú en el móvil (sin JavaScript) */
+.menu-movil { display: none; }
+@media (max-width: 720px) {
+  .cabecera .envoltura { gap: 10px; }
+  .cabecera .nav { margin-left: auto; }
+  .menu-movil { display: block; }
+  .menu-movil summary { list-style: none; width: 44px; height: 44px; display: grid; place-items: center; border: 1px solid var(--linea); border-radius: 50%; cursor: pointer; }
+  .menu-movil summary::-webkit-details-marker { display: none; }
+  .menu-movil summary svg { width: 20px; height: 20px; }
+  .menu-movil nav { position: absolute; left: 12px; right: 12px; top: calc(100% + 4px); display: flex; flex-direction: column; padding: 8px; background: var(--blanco); border: 1px solid var(--linea); border-radius: 20px; box-shadow: 0 24px 48px -20px rgb(0 0 0 / .4); }
+  .menu-movil nav a { padding: 13px 16px; border-radius: 12px; text-decoration: none; font-weight: 600; }
+}
+@media (prefers-color-scheme: dark) { .plan .etiqueta-plan { color: #1a0f07; } }
+.prueba .rp-sello { align-self: flex-start; }
+.prueba .rp-texto { font-size: 1.08rem; }
+.prueba .rp-texto strong { font-weight: 600; color: #fff; }
